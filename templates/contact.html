@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us</title>
+
+<link rel="stylesheet" href="../static/css/style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+
+            <div class="logo">
+                <i class="fas fa-paw"></i>
+                <div>
+                    <h2>Happy Paws</h2>
+                    <p>Pet Adoption</p>
+                </div>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="pets.html">Available Pets</a></li>
+                <li><a href="adoption.html">Adoption Info</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+                <li><a href="development.html">Development</a></li>
+            </ul>
+
+        </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Contact <span>Us</span></h1>
+        <p>Send us your message and we will reply soon.</p>
+    </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-card" style="width:500px">
+
+<h2>Send a Message</h2>
+
+<form action="thankyou.html" method="GET">
+
+    <label>Name</label><br>
+    <input type="text" name="name" required style="width:100%;padding:10px;margin:10px 0">
+
+    <label>Email</label><br>
+    <input type="email" name="email" required style="width:100%;padding:10px;margin:10px 0">
+
+    <label>Comment</label><br>
+    <textarea name="comment" required style="width:100%;padding:10px;margin:10px 0"></textarea>
+
+    <button type="submit" class="btn primary" style="width:100%">
+        Submit
+    </button>
+
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Happy Paws Pet Adoption</p>
+</footer>
+
+</body>
+</html>
